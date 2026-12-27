@@ -1,31 +1,51 @@
-## HotelMate – Hotel Management System
+# HotelMate – Full-Stack Hotel Management System
 
-HotelMate is a full-stack hotel management application built using Java, Spring Boot, MySQL, and React. The project focuses on simplifying hotel operations through efficient room management, booking workflows, secure authentication, and role-based access control.
+HotelMate is a full-stack hotel management application developed using Java, Spring Boot, MySQL, and React. It streamlines hotel operations by providing room management, reservation handling, user authentication, and administrative functionalities. The application focuses on secure access, reliable booking workflows, and efficient database management.
 
-### Key Features
-- **User Authentication:** Secure JWT-based authentication using Spring Security and custom JWT filters.
-- **Role-Based Access Control:** Different access permissions for users and administrators.
+## Key Features
+
+- **Authentication & Authorization:** Secure JWT-based authentication using Spring Security and custom JWT filters.
+- **Role-Based Access Control:** Separate permissions and functionalities for users and administrators.
 - **OTP Verification:** OTP-based user registration and password recovery.
-- **Room Management:** Manage hotel rooms, room details, availability, and pricing.
-- **Booking Management:** Complete room reservation workflows with availability validation.
-- **Concurrency Handling:** Transactional booking operations to prevent overlapping reservations and double bookings.
-- **RESTful APIs:** Designed and implemented 15+ REST APIs for hotel management operations.
+- **Room Management:** Manage room details, categories, pricing, and availability.
+- **Booking & Reservations:** End-to-end room booking and reservation management with availability validation.
+- **Concurrency Handling:** Transactional booking operations using `@Transactional` to prevent overlapping reservations and double bookings.
+- **RESTful API Development:** Designed and implemented 15+ REST APIs for various hotel management operations.
 - **Database Management:** MySQL integration using Spring Data JPA and Hibernate.
-- **AI Integration:** Spring AI integration to explore AI-powered application functionality.
-- **Containerization:** Docker support for consistent application deployment.
+- **AI Integration:** Spring AI integration for exploring AI-powered application capabilities.
 
-### Technology Stack
-- **Backend:** Java 17, Spring Boot, Spring Data JPA, Hibernate
-- **Frontend:** React, Tailwind CSS
-- **Database:** MySQL
-- **Security:** Spring Security, JWT, OTP
-- **AI:** Spring AI
-- **DevOps:** Docker
+## Technology Stack
 
-## DevOps Workflow
+| Category | Technologies |
+|---|---|
+| Backend | Java 17, Spring Boot |
+| Frontend | React, Tailwind CSS |
+| Database | MySQL |
+| ORM | Spring Data JPA, Hibernate |
+| Security | Spring Security, JWT |
+| Verification | OTP |
+| AI | Spring AI |
+| DevOps | Docker, Kubernetes |
+| CI/CD | Jenkins |
+| Monitoring | Prometheus, Grafana |
 
-As part of the DOSS-TH CIE-01 DevOps demonstration, the project workflow covers:
+## DevOps & CI/CD
 
-**Git → Jenkins → Docker → Kubernetes → Prometheus → Grafana**
+The project also serves as part of the DOSS-TH CIE-01 DevOps demonstration.
 
-Git pushes to the `main` branch trigger the Jenkins CI/CD pipeline for automated integration and deployment testing.
+**Workflow:**
+
+Git → Jenkins → Docker → Kubernetes → Prometheus → Grafana
+
+- Configured Jenkins CI/CD integration with GitHub.
+- Git pushes to the `main` branch automatically trigger the Jenkins pipeline.
+- Integrated containerization and Kubernetes deployment workflows.
+- Configured Prometheus and Grafana for monitoring and visualization.
+- Performed multiple pipeline execution and integration tests.
+
+## Deployment
+
+**Live Application:** https://hotel-management-h.vercel.app/
+
+**GitHub Repository:** https://github.com/Kshitijkolekar555/Hotel-Management-Project
+
