@@ -1,6 +1,6 @@
 ## HotelMate – Hotel Management System
 
-HotelMate is a full-stack hotel management application built using Java, Spring Boot, MySQL, and React. The project focuses on simplifying hotel operations through efficient room management, booking workflows, secure authentication, and role-based access control.
+HotelMate  is a full-stack hotel management application built using Java, Spring Boot, MySQL, and React. The project focuses on simplifying hotel operations through efficient room management, booking workflows, secure authentication, and role-based access control.
 
 ### Key Features
 - **User Authentication:** Secure JWT-based authentication using Spring Security and custom JWT filters.
